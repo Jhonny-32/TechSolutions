@@ -13,7 +13,7 @@ export default function Navbar() {
     }}>
       <div style={{ display: "flex", alignItems: "center", gap: "0.5rem" }}>
         <span style={{ fontSize: "1.5rem" }}>🖥️</span>
-        <span style={{ fontWeight: "bold", fontSize: "1.2rem", color: "#000" }}>Tech Solutions</span>
+        <span style={{ fontWeight: "bold", fontSize: "1.2rem", color: "#000" }}>PetCare</span>
       </div>
       <div style={{
         flex: 1,

@@ -11,7 +11,7 @@ export default function Hero() {
     }}>
       <div>
         <h1 style={{ fontSize: "2.5rem", marginBottom: "2rem" }}>
-          Ofrecemos servicios tecnológicos de primera categoría.
+          Cuida a tu mascota con <strong>PetCare</strong>
         </h1>
         <button style={{
           padding: "0.5rem 2rem",
@@ -20,7 +20,7 @@ export default function Hero() {
           cursor: "pointer"
         }}>Ahora</button>
       </div>
-      <img src="https://img.freepik.com/vector-gratis/vector-tecnologia-red-futurista-azul_53876-151537.jpg?semt=ais_incoming&w=740&q=80"
+      <img src="https://abelardoyepes.com/wp-content/uploads/2019/11/b19.jpg"
         alt="Tech"
         style={{ width: "350px", height: "350px", objectFit: "cover", borderRadius: "4px" }}
       />
