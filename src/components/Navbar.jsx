@@ -21,11 +21,11 @@ export default function Navbar() {
         justifyContent: "center",
         gap: "2rem"
       }}>
-        <Link to="/" style={{ color: "#000", textDecoration: "none" }}>Home</Link>
-        <Link to="/" style={{ color: "#000", textDecoration: "none" }}>Services</Link>
-        <Link to="/contact" style={{ color: "#000", textDecoration: "none" }}>Contact</Link>
-        <Link to="/login" style={{ color: "#000", textDecoration: "none" }}>Login</Link>
-        <Link to="/register" style={{ color: "#000", textDecoration: "none" }}>Register</Link>
+        <Link to="/" style={{ color: "#000", textDecoration: "none" }}>Inicio</Link>
+        <Link to="/" style={{ color: "#000", textDecoration: "none" }}>Servicios</Link>
+        <Link to="/contact" style={{ color: "#000", textDecoration: "none" }}>Contacto</Link>
+        <Link to="/login" style={{ color: "#000", textDecoration: "none" }}>Iniciar sesión</Link>
+        <Link to="/register" style={{ color: "#000", textDecoration: "none" }}>Registrarse</Link>
       </div>
     </nav>
   );

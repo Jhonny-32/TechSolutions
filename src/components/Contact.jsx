@@ -19,7 +19,7 @@ export default function Contact() {
         maxWidth: "900px"
       }}>
         <div style={{ maxWidth: "400px", width: "100%" }}>
-          <h1 style={{ fontSize: "2.5rem", marginBottom: "2rem" }}>Contact</h1>
+          <h1 style={{ fontSize: "2.5rem", marginBottom: "2rem" }}>Contacto</h1>
           <form>
             <label>Name</label>
             <input type="text" placeholder="name" style={{

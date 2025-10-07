@@ -19,21 +19,21 @@ export default function Footer() {
           <span style={{ fontWeight: "bold", fontSize: "1.2rem", marginLeft: "0.5rem" }}>Tech Solutions</span>
         </div>
         <div>
-          <div style={{ fontWeight: "bold", marginBottom: "0.5rem" }}>Connect</div>
+          <div style={{ fontWeight: "bold", marginBottom: "0.5rem" }}>Conectar</div>
           <div>Instagram</div>
           <div>Facebook</div>
           <div>Pinterest</div>
           <div>YouTube</div>
         </div>
         <div>
-          <div style={{ fontWeight: "bold", marginBottom: "0.5rem" }}>Resources</div>
+          <div style={{ fontWeight: "bold", marginBottom: "0.5rem" }}>Recursos</div>
           <div>Return Policy</div>
           <div>Track An Order</div>
           <div>FAQs</div>
           <div>Privacy Policy</div>
         </div>
         <div>
-          <div style={{ fontWeight: "bold", marginBottom: "0.5rem" }}>About</div>
+          <div style={{ fontWeight: "bold", marginBottom: "0.5rem" }}>Sobre</div>
           <div>Our Story</div>
           <div>Careers</div>
           <div>Press</div>

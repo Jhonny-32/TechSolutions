@@ -7,6 +7,8 @@ import Contact from "./components/Contact";
 import Register from "./components/Register";
 import Login from "./components/Login";
 import ServiceDetail from "./components/ServiceDetail";
+import Dashboard from "./components/Dashboard";
+import RegisterService from "./components/RegisterService";
 
 function App() {
   return (
@@ -23,6 +25,8 @@ function App() {
         <Route path="/register" element={<Register />} />
         <Route path="/login" element={<Login />} />
         <Route path="/services/:name" element={<ServiceDetail />} />
+        <Route path="/dashboard" element={<Dashboard />} />
+        <Route path="/registerService" element={<RegisterService />} />
       </Routes>
       <Footer />
     </Router>

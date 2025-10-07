@@ -1,15 +1,21 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import { useParams } from "react-router-dom";
-import { services } from "./Services";
+import { fetchServices } from "../api/fetchServices";
 
 export default function ServiceDetail() {
   const { name } = useParams();
   const decodedName = decodeURIComponent(name);
-  const service = services.find(
-    s => s.name.toLowerCase() === decodedName.toLowerCase()
-  );
-
+  const [service, setService] = useState(null);
   const [quantity, setQuantity] = useState(1);
+
+  useEffect(() => {
+    fetchServices().then(response => {
+      const found = response.data.find(
+        s => s.name.toLowerCase() === decodedName.toLowerCase()
+      );
+      setService(found);
+    });
+  }, [decodedName]);
 
   if (!service) return <div style={{ textAlign: "center", margin: "2rem" }}>Service not found</div>;
 
@@ -29,7 +35,7 @@ export default function ServiceDetail() {
         width: "100%"
       }}>
         <img
-          src={service.img}
+          src={service.image}
           alt={service.name}
           style={{
             width: "400px",
@@ -40,7 +46,7 @@ export default function ServiceDetail() {
         />
         <div style={{ maxWidth: "500px", width: "100%" }}>
           <h2 style={{ fontSize: "2.5rem", marginBottom: "1rem" }}>{service.name}</h2>
-          <div style={{ fontSize: "2rem", fontWeight: "bold", marginBottom: "1rem" }}>{service.price}</div>
+          <div style={{ fontSize: "2rem", fontWeight: "bold", marginBottom: "1rem" }}>${service.price}</div>
           <p style={{ marginBottom: "2rem" }}>{service.description}</p>
           <div style={{ marginBottom: "1rem" }}>
             <span style={{ marginRight: "1rem" }}>Quantity</span>
